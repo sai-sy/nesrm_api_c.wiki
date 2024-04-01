@@ -1,3 +1,3 @@
 # Why the NESRM API
 
-NESRM is a collection of tools, services, and data pipelines. Each of these tools, services, and pipelines needs to interop with the database and each other. Direct database access means different services invoke different standards and apply different logic (implementation-wise) for each query. A central API to manage database access will allow for a single standard of models, and a standardized ETL flow. 
+NESRM is a collection of tools, services, and data pipelines which come together as a Customer Data Platform (CDP). Each of these tools, services, and pipelines needs to interop with the database and each other. Direct database access means different services invoke different standards and apply different logic (implementation-wise) for each query. A central API to manage database access will allow for a single standard of models, and a standardized ETL flow. 
