@@ -14,8 +14,12 @@
 ```json
 {
   "rows":[
-    {rowContent},
-    {rowContent}
+    {
+      "rowContentFieldName": "rowContentFieldValue"
+    },
+    {
+      "rowContentFieldName": "rowContentFieldValue"
+    }
   ]
 }
 ```
