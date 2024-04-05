@@ -11,3 +11,11 @@ Need to contain a body like this
 }
 ```
 and will create a row of that information
+# Database
+## Columns
+|uuid|created_at|name|linkedin_link|
+|----|----------|----|------------|
+|uuid|timestamptz|text|text|
+|----|-----------|----|---|
+|unique||unique|unique|
+|not nullable||not nullable|not nullable|
