@@ -13,8 +13,9 @@
 - POST is more complicated. Instead of differentiating between a single insert or a bulk insert, expect an array of objects at a plural endpoint `/persons`
 ```json
 {
-  rows:[
-    {rowContent},{rowContent}
+  "rows":[
+    {rowContent},
+    {rowContent}
   ]
 }
 ```
