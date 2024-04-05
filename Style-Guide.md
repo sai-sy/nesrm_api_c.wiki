@@ -5,6 +5,19 @@
 
 ## Spelling
 1. UUID is always capitalized, in every instance but in direct database queries (the way SQL standard vs PostgreSQL handles capitalization)
+# API
+## Endpoints
+- Endpoints should be singular if it can only return a single resource, otherwise, it should be plural
+`/person` doesn't make sense but `/person/123` does
+`/persons` is used to query a group of persons
+- POST is more complicated. Instead of differentiating between a single insert or a bulk insert, expect an array of objects at a plural endpoint `/persons`
+```json
+{
+  rows:[
+    {rowContent},{rowContent}
+  ]
+}
+```
 # Database
 - Table names are singular (person not persons or people)
 - Table names are lowercase (campaign not CAMPAIGN)
