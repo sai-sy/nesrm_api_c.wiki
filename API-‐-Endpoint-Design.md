@@ -1,4 +1,4 @@
-# Naming Semantics
+# Naming Semantics + Boilerplate 
 `route/table.go`
 ```go
 func HandleGetTableByUUID(c *gin.Content){
