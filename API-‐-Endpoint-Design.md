@@ -36,3 +36,12 @@ Notice how we use "tables" instead of "table". That is because each request will
 ## GET /table
 ## POST /table
 # Error Handling
+## Resource Not Found
+If a query returns nothing. Normally you return the error. But here we return the null object. They ask for an object within certain conditions, we give them all the objects within those conditions: null
+```go
+return nil, errors.New("No resources found")
+```
+Then we handle it like this. Notice we return the object not the error unlike other cases
+```go
+c.IndentedJSON(http.StatusNotFound, object)
+```
