@@ -1,7 +1,7 @@
 # Naming Semantics
 `route/table.go`
 ```go
-func HandleGetTablesByUUID(c *gin.Content){
+func HandleGetTableByUUID(c *gin.Content){
   //Connection
   //validate Request
   //Logic
@@ -14,10 +14,9 @@ func HandleGetTablesByUUID(c *gin.Content){
   c.IndentedJSON(http.StatusOK, *campaigns)
 }
 
-func GetTablesByUUID(connPool *pgxpool.Pool UUID string) (*[]models.Table, error){
+func GetTableByUUID(connPool *pgxpool.Pool UUID string) (*[]models.Table, error){
 }
 ```
-Notice how we use "tables" instead of "table". That is because each request will return a slice/array of objects. Always an array. Semantically, we expect an array back. 
 # Return value
 ```JSON
 [
