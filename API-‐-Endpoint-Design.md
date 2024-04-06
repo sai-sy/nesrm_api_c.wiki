@@ -22,6 +22,11 @@ func HandleGetTableByUUID(c *gin.Content){
 func GetTableByUUID(connPool *pgxpool.Pool UUID string) (*[]models.Table, error){
 }
 ```
+## Notes
+- Logs after the return
+- We return the err unless the resource wasn't found [Error Handling](#Error Handling]
+
+
 # Return value
 ```JSON
 [
