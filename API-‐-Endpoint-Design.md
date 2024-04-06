@@ -1,6 +1,7 @@
 # Naming Semantics + Boilerplate 
 `route/table.go`
 ```go
+// /table/:UUID
 func HandleGetTableByUUID(c *gin.Content){
   //Connection
   //validate Request
