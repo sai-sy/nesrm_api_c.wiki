@@ -7,9 +7,12 @@
 1. UUID is always capitalized, in every instance but in direct database queries (the way SQL standard vs PostgreSQL handles capitalization)
 # API
 ## Error Handling
-If a query returns nothing
+If a query returns nothing. Normally you return the error. But here we return the null object. They ask for an object within certain conditions, we give them all the objects within those conditions: null
 ```go
 return nil, errors.New("No resources found")
+```
+```go
+c.IndentedJSON(http.StatusNotFound, object)
 ```
 ## Endpoints Semantics
 - There should be no public access to an INSERT query. All insert's need to go through a deduplication check
