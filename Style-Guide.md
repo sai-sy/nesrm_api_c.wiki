@@ -6,7 +6,12 @@
 ## Spelling
 1. UUID is always capitalized, in every instance but in direct database queries (the way SQL standard vs PostgreSQL handles capitalization)
 # API
-## Endpoints
+## Error Handling
+If a query returns nothing
+```go
+return nil, errors.New("No resources found")
+```
+## Endpoints Semantics
 - There should be no public access to an INSERT query. All insert's need to go through a deduplication check
 - Endpoints should be singular if it can only return a single resource, otherwise, it should be plural
 `/person` doesn't make sense but `/person/123` does
