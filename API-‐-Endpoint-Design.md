@@ -34,6 +34,19 @@ func GetTableByUUID(connPool *pgxpool.Pool UUID string) (*[]models.Table, error)
 # Routes
 ## GET /table
 ## POST /table
+something something don't give insert access something something make sure you only accept array of objects
+```JSON
+{
+  "rows":[
+    {
+      "UUID":"value",
+    },
+    {
+      "UUID":"value",
+    },    
+  ]
+}
+```
 # Error Handling
 ## Resource Not Found
 If a query returns nothing. Normally you return the error. But here we return the null object. They ask for an object within certain conditions, we give them all the objects within those conditions: null
