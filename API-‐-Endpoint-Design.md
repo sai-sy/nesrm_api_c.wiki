@@ -7,8 +7,13 @@ func HandleGetTableByUUID(c *gin.Content){
   //Logic
   tables, err := GetTablesByyUUID(connPool, UUID)
   if err != nil {
+    if err.Error() == "No resources found" {
+      log.Println(err)
+      c.IndentedJSON(http.StatusNotFound, campaign)
+      return
+    }
     log.Println(err)
-    c.IndentedJSON(http.StatusBadRequest, campaigns)
+    c.IndentedJSON(http.StatusBadRequest, campaign)
     return
   }
   c.IndentedJSON(http.StatusOK, *campaigns)
