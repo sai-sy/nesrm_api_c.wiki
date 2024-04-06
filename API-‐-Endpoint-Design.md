@@ -24,7 +24,7 @@ func GetTableByUUID(connPool *pgxpool.Pool UUID string) (*[]models.Table, error)
 ```
 ## Notes
 - Logs after the return
-- We return the err unless the resource wasn't found see [Error Handling](#error-handling)[Error Handling](#Error Handling]
+- We return the err unless the resource wasn't found see [Error Handling](#error-handling)
 
 
 # Return value
